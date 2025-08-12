@@ -1,0 +1,2 @@
+-- Baseline vacío: marca el punto desde el cual empezamos a llevar historial.
+-- No hace cambios.

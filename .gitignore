@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Credenciales / entorno
+service_account.json
+.env
+
+# Datos locales
+*.sqlite
+backups/
+export_finanzas.xlsx
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
